@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Display</title>
+
+<style>
+html, body {
+  margin:0;
+  height:100%;
+  overflow:hidden;
+  background:#000;
+}
+
+/* 🔥 여기 숫자만 조절하면 됨 */
+:root { --s: 1.55; }
+
+iframe {
+  border:0;
+  transform: scale(var(--s));
+  transform-origin: 0 0;
+  width: calc(100% / var(--s));
+  height: calc(100% / var(--s));
+}
+</style>
+</head>
+
+<body>
+<iframe src="https://s-google-sheets-app-5dq5.glide.page/dl/84aee3"></iframe>
+</body>
+</html>
